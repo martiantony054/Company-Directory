@@ -59,7 +59,8 @@ export const FilterBar = ({ filters, onClose, onFilterChange }) => {
             <div className="w-4 h-4 border-2 border-white rotate-45"></div>
           </div>
           <h1 className="font-bold text-slate-800 tracking-tight text-xl">
-            Dir.Corp
+                        Company Directory
+
           </h1>
         </div>
 
